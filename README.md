@@ -6,6 +6,14 @@ A guided workflow system that walks workers through NIST SP 800-88 compliant dev
 
 ---
 
+## Project Status
+
+This repository is a local/demo prototype and is not deployed to AWS. The backend currently stores data in local JSON files through a DynamoDB-shaped mock database. Running the app locally does not provision AWS resources or require AWS credentials.
+
+An AWS-hosted deployment is not configured here. Features that require real cloud infrastructure are unavailable unless someone intentionally provisions and configures those resources separately.
+
+---
+
 ## What It Does
 
 CityServe processes donated devices that must be securely wiped to federal standards before reuse. This system replaces manual paper checklists with a guided digital workflow:
